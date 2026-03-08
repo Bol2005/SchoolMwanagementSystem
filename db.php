@@ -1,8 +1,9 @@
 <?php
-$host = 'localhost';
-$dbname = 'final_project_db';          
-$username = 'root';                    
-$password = '';                       
+$host = 'sql201.infinityfree.com';
+$port = 3306;
+$dbname = 'f0_41333998_cruddb';          
+$username = 'if0_41333998';                    
+$password = '3FIbdJlFbV';                       
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$dbname;charset=utf8mb4", $username, $password);
